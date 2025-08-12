@@ -1,0 +1,370 @@
+/* ===== CONTACT STYLES ===== */
+
+.contact-content {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* Contact Info */
+.contact-info {
+    padding: 2rem;
+    background: rgba(79, 157, 166, 0.1);
+    border: 1px solid rgba(79, 157, 166, 0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.contact-subtitle {
+    font-size: 1.8rem;
+    color: #4f9da6;
+    margin-bottom: 1rem;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.contact-description {
+    color: #b8b8b8;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.contact-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(79, 157, 166, 0.05);
+    border-radius: 10px;
+    border-left: 3px solid #4f9da6;
+    transition: all 0.3s ease;
+}
+
+.contact-method:hover {
+    background: rgba(79, 157, 166, 0.1);
+    transform: translateX(5px);
+}
+
+.contact-method i {
+    color: #4f9da6;
+    font-size: 1.5rem;
+    width: 30px;
+    text-align: center;
+}
+
+.contact-details h4 {
+    color: #e8e8e8;
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
+}
+
+.contact-details a,
+.contact-details span {
+    color: #b8b8b8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #4f9da6;
+}
+
+/* Contact Form */
+.contact-form {
+    padding: 2rem;
+    background: rgba(79, 157, 166, 0.1);
+    border: 1px solid rgba(79, 157, 166, 0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    color: #e8e8e8;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(26, 26, 46, 0.8);
+    border: 2px solid rgba(79, 157, 166, 0.3);
+    border-radius: 8px;
+    color: #e8e8e8;
+    font-size: 1rem;
+    font-family: 'Roboto', sans-serif;
+    transition: all 0.3s ease;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #4f9da6;
+    box-shadow: 0 0 15px rgba(79, 157, 166, 0.3);
+    background: rgba(26, 26, 46, 0.9);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #b8b8b8;
+    opacity: 0.7;
+}
+
+/* Form Validation Styles */
+.form-group.error input,
+.form-group.error textarea {
+    border-color: #ff6b6b;
+    box-shadow: 0 0 15px rgba(255, 107, 107, 0.3);
+}
+
+.form-group.success input,
+.form-group.success textarea {
+    border-color: #51cf66;
+    box-shadow: 0 0 15px rgba(81, 207, 102, 0.3);
+}
+
+.error-message {
+    color: #ff6b6b;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    display: none;
+}
+
+.form-group.error .error-message {
+    display: block;
+}
+
+.success-message {
+    color: #51cf66;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    display: none;
+}
+
+.form-group.success .success-message {
+    display: block;
+}
+
+/* Submit Button */
+.form .btn {
+    align-self: flex-start;
+    margin-top: 1rem;
+}
+
+/* Circuit Border Effect */
+.contact-info::before,
+.contact-form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    background: linear-gradient(45deg, #4f9da6, #0f3460, #4f9da6) border-box;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: destination-out;
+    mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.contact-info:hover::before,
+.contact-form:hover::before {
+    opacity: 1;
+}
+
+/* Loading State */
+.form-group.loading {
+    position: relative;
+}
+
+.form-group.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #4f9da6;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translateY(-50%) rotate(0deg); }
+    100% { transform: translateY(-50%) rotate(360deg); }
+}
+
+/* Success Animation */
+.form-group.success::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    transform: translateY(-50%);
+    color: #51cf66;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 1.5rem;
+    }
+
+    .contact-method {
+        padding: 0.8rem;
+    }
+
+    .contact-method i {
+        font-size: 1.2rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.8rem;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .contact-content {
+        gap: 3rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 1.8rem;
+    }
+}
+
+/* Hover Effects */
+.contact-method:hover i {
+    color: #0f3460;
+    transform: scale(1.1);
+}
+
+.contact-method:hover .contact-details h4 {
+    color: #4f9da6;
+}
+
+/* Focus States for Accessibility */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid #4f9da6;
+    outline-offset: 2px;
+}
+
+.contact-details a:focus {
+    outline: 2px solid #4f9da6;
+    outline-offset: 2px;
+    border-radius: 3px;
+}
+
+/* Form Submission Animation */
+.form.submitting {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.form.submitting .btn {
+    position: relative;
+    color: transparent;
+}
+
+.form.submitting .btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid white;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Success State */
+.form.success {
+    animation: formSuccess 0.5s ease;
+}
+
+@keyframes formSuccess {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Error State */
+.form.error {
+    animation: formError 0.5s ease;
+}
+
+@keyframes formError {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .contact-method,
+    .form-group input,
+    .form-group textarea {
+        transition: none;
+    }
+
+    .contact-method:hover {
+        transform: none;
+    }
+
+    .form-group.loading::after,
+    .form.submitting .btn::after {
+        animation: none;
+    }
+}

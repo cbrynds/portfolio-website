@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cory Brynds - Microprocessor Design Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components/navigation.css">
+    <link rel="stylesheet" href="css/components/timeline.css">
+    <link rel="stylesheet" href="css/components/projects.css">
+    <link rel="stylesheet" href="css/components/contact.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">CB</span>
+                <div class="circuit-lines">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link active">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- About Section -->
+        <section id="about" class="section active">
+            <div class="container">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <div class="profile-image">
+                            <img src="images/headshot.jpeg" alt="Cory Brynds" class="profile-img">
+                            <div class="circuit-border">
+                                <div class="corner top-left"></div>
+                                <div class="corner top-right"></div>
+                                <div class="corner bottom-left"></div>
+                                <div class="corner bottom-right"></div>
+                            </div>
+                        </div>
+                        <div class="hero-text">
+                            <h1 class="hero-title">Cory Brynds</h1>
+                            <h2 class="hero-subtitle">Microprocessor Design Engineer</h2>
+                            <p class="hero-description">
+                                Passionate researcher and engineer specializing in microprocessor design, 
+                                VLSI, and computer architecture. Dedicated to advancing the frontiers 
+                                of computing through innovative hardware solutions.
+                            </p>
+                            <div class="hero-highlights">
+                                <div class="highlight-item">
+                                    <i class="fas fa-microchip"></i>
+                                    <span>Microprocessor Architecture</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>VLSI Design</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Performance Optimization</span>
+                                </div>
+                            </div>
+                            <div class="hero-cta">
+                                <a href="#projects" class="btn btn-primary">View My Work</a>
+                                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="circuit-divider">
+                        <div class="line"></div>
+                        <div class="node"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+                <div class="timeline">
+
+                    <!-- Graduate Research Assistant -->
+                    <div class="timeline-item" data-year="2024">
+                        <div class="timeline-marker">
+                            <div class="marker-circle"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="job-title">Graduate Researcher</h3>
+                                <span class="company">UCF ECE Department</span>
+                                <span class="duration"> Aug. 2025 - Present</span>
+                            </div>
+                            <p class="job-description">
+                                -
+                            </p>
+                            <div class="job-technologies">
+                                <span class="tech-tag">Verilog</span>
+                                <span class="tech-tag">VHDL</span>
+                                <span class="tech-tag">Cadence</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AMD Intern -->
+                    <div class="timeline-item" data-year="2023">
+                        <div class="timeline-marker">
+                            <div class="marker-circle"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="job-title">Numerical Architecture Intern</h3>
+                                <span class="company">Advanced Micro Devices (AMD)</span>
+                                <span class="duration">May 2025 - Aug. 2025</span>
+                            </div>
+                            <p class="job-description">
+                                -
+                            </p>
+                            <div class="job-technologies">
+                                <span class="tech-tag">SystemVerilog</span>
+                                <span class="tech-tag">C++</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Fusion Compiler</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Undergraduate Researcher -->
+                    <div class="timeline-item" data-year="2022">
+                        <div class="timeline-marker">
+                            <div class="marker-circle"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="job-title">Undergraduate Researcher</h3>
+                                <span class="company">UCF UNARY Lab</span>
+                                <span class="duration">Aug. 2023 - June 2025</span>
+                            </div>
+                            <p class="job-description">
+                                -
+                            </p>
+                            <div class="job-technologies">
+                                <span class="tech-tag">C++</span>
+                                <span class="tech-tag">Performance Analysis</span>
+                                <span class="tech-tag">Compute Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AMD Intern -->
+                    <div class="timeline-item" data-year="2022">
+                        <div class="timeline-marker">
+                            <div class="marker-circle"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="job-title">GPU Research Intern</h3>
+                                <span class="company">Advanced Micro Devices (AMD)</span>
+                                <span class="duration">May 2024 - Aug. 2024</span>
+                            </div>
+                            <p class="job-description">
+                                -
+                            </p>
+                            <div class="job-technologies">
+                                <span class="tech-tag">ROCm</span>
+                                <span class="tech-tag">Performance Analysis</span>
+                                <span class="tech-tag">GPU Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- nScrypt -->
+                    <div class="timeline-item" data-year="2022">
+                        <div class="timeline-marker">
+                            <div class="marker-circle"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="job-title">Electrical Engineering Intern</h3>
+                                <span class="company">nScrypt, Inc.</span>
+                                <span class="duration">Jan. 2023 - Aug. 2023</span>
+                            </div>
+                            <p class="job-description">
+                                -
+                            </p>
+                            <div class="job-technologies">
+                                <span class="tech-tag">PCB Design</span>
+                                <span class="tech-tag">Embedded Software</span>
+                                <span class="tech-tag">Test Equipment</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Limbitless -->
+                    <div class="timeline-item" data-year="2022">
+                        <div class="timeline-marker">
+                            <div class="marker-circle"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="job-title">Electrical Engineering Intern</h3>
+                                <span class="company">Limbitless Solutions</span>
+                                <span class="duration">Jan. 2022 - Jan. 2023</span>
+                            </div>
+                            <p class="job-description">
+                                -
+                            </p>
+                            <div class="job-technologies">
+                                <span class="tech-tag">PCB Design</span>
+                                <span class="tech-tag">PCB Assembly</span>
+                                <span class="tech-tag">Embedded Software</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional timeline items can be added dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="circuit-divider">
+                        <div class="line"></div>
+                        <div class="node"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card" data-category="hardware">
+                        <div class="project-image">
+                            <img src="images/projects/project1.jpg" alt="Project 1">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">RISC-V Processor Design</h3>
+                            <p class="project-description">
+                                Designed and implemented a 32-bit RISC-V processor using Verilog. 
+                                Includes pipelined architecture and performance optimization.
+                            </p>
+                            <div class="project-technologies">
+                                <span class="tech-tag">Verilog</span>
+                                <span class="tech-tag">RISC-V</span>
+                                <span class="tech-tag">Cadence</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="software">
+                        <div class="project-image">
+                            <img src="images/projects/project2.jpg" alt="Project 2">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Performance Analysis Tool</h3>
+                            <p class="project-description">
+                                Developed a Python-based tool for analyzing microprocessor 
+                                performance metrics and generating detailed reports.
+                            </p>
+                            <div class="project-technologies">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Data Analysis</span>
+                                <span class="tech-tag">Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="research">
+                        <div class="project-image">
+                            <img src="images/projects/project3.jpg" alt="Project 3">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Cache Optimization Research</h3>
+                            <p class="project-description">
+                                Research project focused on optimizing cache performance 
+                                for modern microprocessor architectures.
+                            </p>
+                            <div class="project-technologies">
+                                <span class="tech-tag">C++</span>
+                                <span class="tech-tag">Simulation</span>
+                                <span class="tech-tag">Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional project cards can be added dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="circuit-divider">
+                        <div class="line"></div>
+                        <div class="node"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+                
+                <div class="skills-section">
+                    <!-- <h3 class="subsection-title">Technical Skills</h3> -->
+                        
+                        <div class="skill-category">
+                            <h4 class="category-title">Programming Languages</h4>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <i class="fab fa-python"></i>
+                                    <span class="skill-name">Python</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-cpp"></i>
+                                    <span class="skill-name">C++</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-code"></i>
+                                    <span class="skill-name">Verilog</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="88"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-microchip"></i>
+                                    <span class="skill-name">VHDL</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="82"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4 class="category-title">Tools & Software</h4>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <i class="fas fa-tools"></i>
+                                    <span class="skill-name">Cadence</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-cog"></i>
+                                    <span class="skill-name">Synopsys</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-git-alt"></i>
+                                    <span class="skill-name">Git</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fab fa-linux"></i>
+                                    <span class="skill-name">Linux</span>
+                                    <div class="skill-level">
+                                        <div class="skill-bar" data-level="88"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Education & Coursework</h2>
+                    <div class="circuit-divider">
+                        <div class="line"></div>
+                        <div class="node"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+                
+                <div class="education-section">
+                    <h3 class="subsection-title">Education</h3>
+                    <div class="education-timeline">
+                        <div class="education-item">
+                            <div class="education-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="education-content">
+                                <h4 class="degree">Master of Science in Computer Engineering</h4>
+                                <p class="institution">University of Central Florida</p>
+                                <p class="year">2025 - 2026</p>
+                                <p class="gpa">GPA: 4.0/4.0</p>
+                            </div>
+                        </div>
+                        <div class="education-item">
+                            <div class="education-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="education-content">
+                                <h4 class="degree">Bachelor of Science in Computer Engineering</h4>
+                                <p class="institution">University of Central Florida</p>
+                                <p class="year">2021 - 2025</p>
+                                <p class="gpa">GPA: 4.0/4.0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="subsection-title">Relevant Coursework</h3>
+                    <div class="coursework-grid">
+                        <div class="course-item">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>Hardware Arithmetic</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fas fa-cogs"></i>
+                            <span>FPGA Design</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fa-solid fa-server"></i>
+                            <span>Parallel Computer Architecture</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>AI/ML Computer Architecture</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Physical VLSI Design</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fa-solid fa-check-to-slot"></i>
+                            <span>Design Verification</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Hardware Security</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>Semiconductors</span>
+                        </div>
+                        <div class="course-item">
+                            <i class="fa-solid fa-diagram-project"></i>
+                            <span>Deep Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Publications & Awards -->
+                <div class="publications-section">
+                    <h3 class="subsection-title">Publications & Awards</h3>
+                    <div class="publications-timeline">
+
+                        <!-- AMD Graduate Research Fellowship -->
+                        <div class="publication-item">
+                            <div class="publication-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="publication-content">
+                                <h4 class="publication-title">AMD Graduate Research Fellowship</h4>
+                                <p class="publication-venue">AMD + UCF Electrical and Computer Engineering Department</p>
+                                <p class="publication-year">2025-2026</p>
+                            </div>
+                        </div>
+
+                        <!-- CryptOracle -->
+                        <div class="publication-item">
+                            <div class="publication-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="publication-content">
+                                <h4 class="publication-title">"CryptOracle: Characterizing Homomorphic Encryption on CPUs"</h4>
+                                <p class="publication-venue">IEEE International Symposium on Workload Characterization</p>
+                                <p class="publication-year">2025</p>
+                            </div>
+                        </div>
+
+                        <!-- Summa Cum Laude -->
+                        <div class="publication-item">
+                            <div class="publication-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="publication-content">
+                                <h4 class="publication-title">Summa Cum Laude</h4>
+                                <p class="publication-venue">University of Central Florida</p>
+                                <p class="publication-year">2025</p>
+                            </div>
+                        </div>
+
+                        <!-- Senior Design Showcase -->
+                        <div class="publication-item">
+                            <div class="publication-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="publication-content">
+                                <h4 class="publication-title">Senior Design Showcase Finalist</h4>
+                                <p class="publication-venue">UCF Department of Electrical Computer Engineering</p>
+                                <p class="publication-year">2025</p>
+                            </div>
+                        </div>
+
+                        <!-- Senior Design Showcase -->
+                        <div class="publication-item">
+                            <div class="publication-marker">
+                                <div class="marker-circle"></div>
+                            </div>
+                            <div class="publication-content">
+                                <h4 class="publication-title">AMD Undergraduate Research Fellowship</h4>
+                                <p class="publication-venue">AMD + UCF Department of Electrical Computer Engineering</p>
+                                <p class="publication-year">2023-2025</p>
+                            </div>
+                        </div>
+
+
+                        <!-- Additional publications can be added dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="circuit-divider">
+                        <div class="line"></div>
+                        <div class="node"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 class="contact-subtitle">Let's Connect</h3>
+                        <p class="contact-description">
+                            I'm always interested in new opportunities and collaborations. 
+                            Feel free to reach out for research discussions, project collaborations, 
+                            or just to say hello!
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <a href="mailto:your.email@example.com">corybrynds@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fab fa-linkedin"></i>
+                                <div class="contact-details">
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/corybrynds/" target="_blank">linkedin.com/in/corybrynds/</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fab fa-github"></i>
+                                <div class="contact-details">
+                                    <h4>GitHub</h4>
+                                    <a href="https://github.com/cbrynds" target="_blank">github.com/cbrynds</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="contact-details">
+                                    <h4>Location</h4>
+                                    <span>Orlando, FL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Cory Brynds. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/timeline.js"></script>
+</body>
+</html>
